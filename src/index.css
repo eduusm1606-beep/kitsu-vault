@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  /* Superficies y bordes */
+  --color-canvas: #0B1120;
+  --color-surface-card: #1E293B;
+  --color-border-default: #334155;
+
+  /* Acentos */
+  --color-accent-primary: #F97316;
+  --color-accent-secondary: #06B6D4;
+
+  /* Tipografía */
+  --color-text-primary: #F1F5F9;
+  --color-text-secondary: #94A3B8;
+
+  /* Estados semánticos */
+  --color-status-success: #34D399;
+  --color-status-warning: #FCD34D;
+  --color-status-error: #F87171;
+
+  /* Tipografía principal */
+  /*--font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;*/
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+/* Estilos por defecto de toda la página */
+@layer base {
+  body {
+    background-color: var(--color-bg-canvas);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
